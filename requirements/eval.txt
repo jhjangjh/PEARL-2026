@@ -1,0 +1,9 @@
+# Evaluation (tools/infer.py, tools/score.py). Python 3.12. These are the versions behind the reported numbers.
+torch==2.9.0
+torchvision==0.24.0
+transformers==4.57.0
+accelerate==1.12.0
+qwen-vl-utils==0.0.14
+opencv-python-headless==4.12.0.88
+numpy==2.2.6
+pillow==12.0.0

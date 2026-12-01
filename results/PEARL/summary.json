@@ -1,0 +1,137 @@
+{
+ "DynSuperCLEVR": {
+  "n_items": 1155,
+  "unparsed": 2,
+  "overall_item_acc": 67.19,
+  "by_qtype": {
+   "factual": {
+    "acc": 72.99,
+    "n": 785
+   },
+   "predictive": {
+    "acc": 54.21,
+    "n": 273
+   },
+   "counterfactual": {
+    "acc": 56.7,
+    "n": 97
+   }
+  },
+  "by_final_op": {
+   "exist": {
+    "acc": 58.76,
+    "n": 451
+   },
+   "query_moving_fast": {
+    "acc": 73.6,
+    "n": 197
+   },
+   "greater_linear_velocities": {
+    "acc": 83.45,
+    "n": 139
+   },
+   "query_moving_direction": {
+    "acc": 46.91,
+    "n": 81
+   },
+   "query_engine": {
+    "acc": 55.56,
+    "n": 81
+   },
+   "query_floating": {
+    "acc": 88.75,
+    "n": 80
+   },
+   "query_color": {
+    "acc": 71.43,
+    "n": 63
+   },
+   "query_shape": {
+    "acc": 80.95,
+    "n": 63
+   }
+  },
+  "yes_rate": {
+   "pred": 33.12,
+   "ground_truth": 48.31
+  }
+ },
+ "ComPhy": {
+  "n_items": 2000,
+  "unparsed": 10,
+  "overall_item_acc": 68.25,
+  "by_qtype": {
+   "counterfactual": {
+    "acc": 64.59,
+    "n": 1254
+   },
+   "factual": {
+    "acc": 71.93,
+    "n": 545
+   },
+   "predictive": {
+    "acc": 81.09,
+    "n": 201
+   }
+  },
+  "by_factual_family": {
+   "event_query": {
+    "acc": 78.74,
+    "n": 127
+   },
+   "object_query": {
+    "acc": 73.21,
+    "n": 112
+   },
+   "event_exist": {
+    "acc": 91.18,
+    "n": 68
+   },
+   "object_charge_count": {
+    "acc": 84.0,
+    "n": 50
+   },
+   "object_mass_query": {
+    "acc": 54.35,
+    "n": 46
+   },
+   "object_both_query": {
+    "acc": 34.09,
+    "n": 44
+   },
+   "object_mass_count": {
+    "acc": 60.87,
+    "n": 23
+   },
+   "object_mass_exist": {
+    "acc": 76.47,
+    "n": 17
+   },
+   "object_charge_query": {
+    "acc": 62.5,
+    "n": 16
+   },
+   "event_count": {
+    "acc": 69.23,
+    "n": 13
+   },
+   "object_mass_compare2": {
+    "acc": 54.55,
+    "n": 11
+   },
+   "object_charge_exist": {
+    "acc": 81.82,
+    "n": 11
+   },
+   "object_mass_compare1": {
+    "acc": 71.43,
+    "n": 7
+   }
+  },
+  "yes_rate": {
+   "pred": 56.09,
+   "ground_truth": 52.2
+  },
+  "note": "fixed 2,000-item subset (every 10th item of the 21,850-item val set); predictive/counterfactual are per-option accuracy"
+ }
+}

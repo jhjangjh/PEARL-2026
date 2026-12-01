@@ -1,0 +1,6 @@
+# Data building (tools/build_items.py, tools/build_datasets.py). Python 3.9+.
+# Also needs the ffmpeg command line tool with libx264 (the release used ffmpeg 4.4).
+# opencv 4.10 reproduces the released training clips pixel-exactly; other versions differ slightly in the
+# intermediate mp4v encoding.
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
