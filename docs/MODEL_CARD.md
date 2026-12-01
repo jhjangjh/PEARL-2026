@@ -15,6 +15,10 @@ tags:
 **PEARL: Physical Event-Aware Reinforcement Learning for Multi-Object Dynamic Causal Understanding.**
 Code, training recipe and evaluation: [github.com/jhjangjh/PEARL-2026](https://github.com/jhjangjh/PEARL-2026).
 
+<p align="center">
+  <img src="https://huggingface.co/jhjangjh/PEARL/resolve/main/assets/PEARL.png" alt="PEARL overview" width="100%">
+</p>
+
 PEARL is a video LLM (Qwen3-VL-8B architecture) for questions about videos of multiple colliding objects. Before
 answering, it writes a physical-state block (objects, speeds, speed trends, timed collisions, enter/exit events,
 mass and charge, a one-second-ahead prediction). It was trained from MLLM-4D-RFT-1.0 in two stages: SFT on
