@@ -20,16 +20,13 @@ states that **agree with the physics simulator's logs**, not only for correct fi
 
 ## Method
 
-```mermaid
-flowchart LR
-  A["Simulator logs<br/>(DynSuperCLEVR, ComPhy train splits)"] --> B["Ground-truth physical states"]
-  B --> C["Templated SFT targets<br/>7,810"]
-  B --> D["RL prompts + state targets<br/>2,012"]
-  C --> E["Stage 1: state-grounded SFT<br/>from MLLM-4D-RFT-1.0"]
-  E --> F["Stage 2: GRPO with<br/>simulator-verified rewards"]
-  D --> F
-  F --> G["PEARL"]
-```
+<p align="center">
+  <img src="assets/PEARL.png" alt="PEARL overview" width="100%">
+</p>
+
+*(a) Ground-truth physical states are computed from simulator logs, without human labels. (b) Stage 1 teaches the
+model to write the state block before answering. (c) Stage 2 runs GRPO; the physical-state reward checks each
+response's state block against the simulator state.*
 
 **Physical-state block.** A real target from the DynSuperCLEVR training data:
 
@@ -180,6 +177,7 @@ data/             id lists of the released training data
 results/          summary of the reported evaluation, SFT and GRPO training logs
 requirements/     data / train / eval environments
 docs/             model card for the Hugging Face release
+assets/           method figure
 ```
 
 ## Built on
