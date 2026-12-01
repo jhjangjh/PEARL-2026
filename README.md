@@ -1,5 +1,13 @@
 # PEARL: Physical Event-Aware Reinforcement Learning for Multi-Object Dynamic Causal Understanding
 
+[![Hugging Face model](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-PEARL-yellow)](https://huggingface.co/jhjangjh/PEARL)
+
+## News
+
+- **2026.12** 🤗 The PEARL model weights are released on Hugging Face: [jhjangjh/PEARL](https://huggingface.co/jhjangjh/PEARL).
+
+## Overview
+
 PEARL trains a video LLM to understand **who hits whom, when, how fast, why, and what happens next** in videos of
 multiple colliding objects. Before answering, the model writes a structured **physical-state block**: the objects,
 their speeds and speed trends, every collision with its time, objects entering or leaving the scene, latent
@@ -8,7 +16,7 @@ states that **agree with the physics simulator's logs**, not only for correct fi
 
 - No human labels and no external LLM: training targets and rewards are computed from simulator logs.
 - At test time the model needs only the video.
-- Model: [`jhjangjh/PEARL`](https://huggingface.co/jhjangjh/PEARL) (Qwen3-VL-8B architecture, bf16).
+- 🤗 Model: [`jhjangjh/PEARL`](https://huggingface.co/jhjangjh/PEARL) (Qwen3-VL-8B architecture, bf16).
 
 ## Method
 
