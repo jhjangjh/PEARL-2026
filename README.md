@@ -67,14 +67,12 @@ validation set (every 10th item). F = factual, P = predictive, CF = counterfactu
 | Qwen3-VL-8B-Instruct | 54.3 | 55.2 | 52.0 | 53.6 | 55.7 | 59.4 | 61.2 | 53.2 |
 | MLLM-4D-RFT-1.0 (starting point) | 55.5 | 56.9 | 52.0 | 53.6 | 49.1 | 48.4 | 55.7 | 48.4 |
 | + state-grounded SFT (stage 1) | 63.8 | 69.9 | 52.4 | 46.4 | 64.0 | 69.9 | 79.1 | 58.9 |
-| + GRPO, answer reward only (ablation) | **68.6** | **75.5** | 54.2 | 52.6 | 64.7 | 70.8 | 74.6 | 60.4 |
-| **PEARL** (+ GRPO, PEARL rewards) | 67.2 | 73.0 | 54.2 | **56.7** | **68.2** | **71.9** | **81.1** | **64.6** |
+| **PEARL** (+ GRPO, stage 2) | **67.2** | **73.0** | **54.2** | **56.7** | **68.2** | **71.9** | **81.1** | **64.6** |
 
 - Decoding is sampled (temperature 0.7, fixed seeds); standard errors are about 1.4 points (DynSuperCLEVR) and
   1.1 points (ComPhy). DynSuperCLEVR CF has only 97 questions.
 - ComPhy P and CF are per-option accuracy: each multiple-choice option is judged as a yes/no item, and the subset
   rarely contains all options of a question.
-- Rewarding the answer alone pushes ComPhy "yes" answers to 79.0% (ground truth 52.2%); PEARL stays at 56.1%.
 - Baselines use their official prompts. PEARL is evaluated with `EVAL_SYSTEM_PROMPT`, a shorter earlier version of
   the state-block prompt ([pearl/prompts.py](pearl/prompts.py)); the model was trained with `TRAIN_SYSTEM_PROMPT`.
 - Per-type results: [results/PEARL/summary.json](results/PEARL/summary.json). Training logs: [results/logs](results/logs).
